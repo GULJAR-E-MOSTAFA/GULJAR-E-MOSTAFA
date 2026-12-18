@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Guljar-E-Mostafa</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<h3 align="center">A passionate Cybersecurity Expert • Full-Stack & Blockchain Developer • Building secure web & decentralized systems from Bangladesh</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=guljar-e-mostafa&label=Profile%20views&color=0e75b6&style=flat" alt="guljar-e-mostafa" /> </p>
 
